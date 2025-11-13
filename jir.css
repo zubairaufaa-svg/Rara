@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.title{
+    color: aliceblue;
+    background-color: darkred;
+    text-align: center;
+    font-size: 25px;
+       font-family: "Pacifico", cursive;
+}
+
+.judul{
+    border: 5px solid rgba(255, 0, 0, 0.336);
+}
+
+.op{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.iya{
+    text-align: center;
+    font-size: 30px;
+   font-family: "Playwrite HU", cursive;
+   color: darkred;
+    
+}
+.oke{
+    text-align: center;
+    font-size: 16px;
+    font-family: "Elms Sans", sans-serif;
+}
+
+.as{
+     width: 550px;
+    height: 450px;
+}
+
+.ad{
+         width: 550px;
+    height: 450px;
+}
+
+.ewq {
+  display: flex;
+  flex-direction: column; 
+  gap: 30px; 
+  align-items: center; 
+}
+.qwe {
+  background-color: rgba(79, 79, 79, 0.256);
+  padding: 30px;
+  margin: 20px;
+  border: 2px;
+  width: 85%;
+  font-family: "Elms Sans", sans-serif;
+  border-radius: 10px;
+}
+
+
+.yt{
+      font-family: "Elms Sans", sans-serif;
+      color: darkred;
+}

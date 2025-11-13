@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap');
+
+.footer {
+  padding: 10px;
+  background-color: #858585;
+  border-top: 10px solid darkred;
+  font-family: "Playwrite CU", cursive;
+  color: rgb(255, 255, 255);
+}
+
+.muka {
+  width: 100px;
+  height: 100px;
+  border-radius: 5%;
+  object-fit: cover;
+}
+
+.akun p {
+  margin: 5px;
+  font-size: 15px;
+}
